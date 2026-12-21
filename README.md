@@ -185,7 +185,9 @@ member's notebook in that folder, and only members can read it.
 - See every member's notebook, view-only, and when each member last synced. The date turns amber after two days.
 - Search the lab by words, codes, or names with **Search the lab**, or by structure with **Draw…**.
 - Copy a member's reaction, reagent table, and protocol into a new entry in your own notebook with
-  **Use as template…**.
+  **Use as template…**. A tag above the copied protocol credits the member and their entry, for example "Protocol
+  from A. Smith (AS-03-017)". If that protocol was itself copied, the tag credits every author in order. You cannot
+  edit or remove the tag.
 - Share and fetch right away with **Sync now**.
 
 ### Set up a lab
