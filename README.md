@@ -6,7 +6,7 @@
 
 **[Download the latest version](../../releases/latest)** for Windows 11 or a Mac with an Apple chip.
 
-NoteBoc is a lab notebook for synthetic chemists. Each entry holds a reaction's scheme, reagent table, procedure,
+NoteBoc is a lab notebook for synthetic chemists. Each entry holds a reaction's scheme, reagent table, protocol,
 and NMR.
 
 ## What NoteBoc does
@@ -15,7 +15,7 @@ and NMR.
   table filled in.
 - **Calculates amounts** from a structure, nickname, or IUPAC name: MW, formula, mmol, and equivalents.
 - **Checks NMR** from a Bruker zip or MestReNova export, predicting the shifts and giving a confidence
-  estimate that you made the expected product.
+  estimate that you made the expected product, for you to accept or reject.
 - **Maps routes** by linking each starting material to the entry that made it, and shows every step, its runs, and
   the overall yield in the Route map.
 - **Finds past work** by comparing runs of the same reaction, finding similar reactions, and searching by text or
@@ -118,10 +118,19 @@ To add a spectrum, open the entry's **NMR** tab, choose **Add spectrum…**, and
 - **A MestReNova export.** In MestReNova 16 or later, choose **File ▸ Save As** and the format **ASM (.json)**. Your
   own integrals make the check stronger.
 
-NoteBoc shows the spectrum, its multiplets, a predicted assignment, and one of these verdicts: **CONFIRMS**,
-**LIKELY**, **DOES NOT CONFIRM**, or **INCONCLUSIVE**. The verdict comes from the DP4 probability that you made the
-expected product rather than another possible product. NoteBoc supports ¹H and ¹³C spectra. You can override the
-verdict if you give a reason.
+NoteBoc predicts the spectrum of the expected product, compares it with your spectrum, and calculates the probability
+that your spectrum confirms the product. The calculation uses the DP4 method, which also weighs other products the
+reaction could give. NoteBoc then shows a predicted assignment and one of these verdicts: **CONFIRMS**, **LIKELY**,
+**DOES NOT CONFIRM**, or **INCONCLUSIVE**. It supports ¹H and ¹³C spectra.
+
+**You decide whether the verdict counts.** Until you review it, the verdict is a suggestion that only the NMR
+tab shows, and the Reaction tab, the Route map, the Lab space, the exports, and Claude show "Not reviewed". To
+review the verdict, choose **Accept**, or type an optional reason and choose **Reject**. A rejected verdict shows as
+"Rejected" and does not count. To take back your decision, choose **Undo**. If a later check gives
+a different verdict, you review it again.
+
+**The verdict is a computational estimate, not proof of structure.** Predicted spectra can be wrong. Check the
+assignment yourself, and confirm the structure with your other characterization data.
 
 You can also work with the spectrum in these ways:
 
@@ -131,8 +140,8 @@ You can also work with the spectrum in these ways:
 - **Compare:** Overlay earlier spectra of the product or starting material.
 - **Share:** **Export…** saves the plot as an image or PDF. **Copy** copies the data string for a paper, such as
   "¹H NMR (500 MHz, CDCl₃) δ …".
-- **Solvent peaks:** NoteBoc looks for solvents named in the entry's table or procedure, and for water and grease.
-  To have your workup and column solvents checked, name them in the procedure.
+- **Solvent peaks:** NoteBoc looks for solvents named in the entry's table or protocol, and for water and grease.
+  To have your workup and column solvents checked, name them in the protocol.
 - **Diastereomers:** Signals doubled by a second diastereomer count toward the product, and NoteBoc estimates the
   dr.
 
@@ -175,7 +184,7 @@ member's notebook in that folder, and only members can read it.
 
 - See every member's notebook, view-only, and when each member last synced. The date turns amber after two days.
 - Search the lab by words, codes, or names with **Search the lab**, or by structure with **Draw…**.
-- Copy a member's reaction, reagent table, and procedure into a new entry in your own notebook with
+- Copy a member's reaction, reagent table, and protocol into a new entry in your own notebook with
   **Use as template…**.
 - Share and fetch right away with **Sync now**.
 
