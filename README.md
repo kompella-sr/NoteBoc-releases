@@ -342,8 +342,8 @@ period.
 - **Windows says "Windows protected your PC":** choose **More info**, then **Run anyway** (see
   [Install](#install)).
 - **A Mac will not open NoteBoc, or says that it is damaged:** see [Install](#install).
-- **Anything else:** tell the NoteBoc author what you did, what happened, and the version shown in
-  **Help ▸ About NoteBoc**.
+- **Anything else:** [report a problem](../../issues) (a free GitHub account is needed) and describe what you did,
+  what happened, and the version shown in **Help ▸ About NoteBoc**.
 
 ## Credits and licenses
 
