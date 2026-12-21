@@ -173,7 +173,7 @@ member's notebook in that folder, and only members can read it.
 
 **Lab space** (Ctrl+L) lets you do the following:
 
-- See every member's notebook, view-only, and when each member last shared. The date turns amber after two days.
+- See every member's notebook, view-only, and when each member last synced. The date turns amber after two days.
 - Search the lab by words, codes, or names with **Search the lab**, or by structure with **Draw…**.
 - Copy a member's reaction, reagent table, and procedure into a new entry in your own notebook with
   **Use as template…**.
@@ -205,7 +205,7 @@ The lab's admin sets it up:
 3. To leave a lab, ask an admin to remove you.
 
 To move to a new computer, choose **Restore from a lab folder…** at first start. Pick the folder and your name, type
-your recovery code, and choose a password. Your notebook and attachments come back as you last shared them, and you
+your recovery code, and choose a password. Your notebook and attachments come back as you last synced them, and you
 get a new recovery code.
 
 Attachments over 512 MB are not shared. If the sync app falls behind, NoteBoc shows the last copy it has.
