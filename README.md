@@ -1,11 +1,11 @@
 # NoteBoc
 
-<img src="logo.png" width="96" alt="NoteBoc logo">
+<img src="https://raw.githubusercontent.com/kompella-sr/NoteBoc-releases/main/logo.png" width="96" alt="NoteBoc logo">
 
 *Your data, Boc-protected.*
 
 **[Download the latest version](../../releases/latest)** for Windows 11 or a Mac with an Apple chip. This
-repository holds released version of NoteBoc.
+repository holds the downloads and this guide; NoteBoc's code is kept elsewhere.
 
 The record of a single reaction tends to be scattered across a ChemDraw file, a stoichiometry table, a written
 procedure and an NMR spectrum, each kept in a different place. NoteBoc is a lab notebook program for synthetic
