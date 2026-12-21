@@ -5,7 +5,7 @@
 *Your data, Boc-protected.*
 
 **[Download the latest version](../../releases/latest)** for Windows 11 or a Mac with an Apple chip. This
-repository holds the downloads and this guide; NoteBoc's code is kept elsewhere.
+repository holds released version of NoteBoc.
 
 The record of a single reaction tends to be scattered across a ChemDraw file, a stoichiometry table, a written
 procedure and an NMR spectrum, each kept in a different place. NoteBoc is a lab notebook program for synthetic
