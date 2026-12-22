@@ -64,6 +64,7 @@ This table lists the everyday tasks in an entry:
 | Repeat a reaction | Choose **New from previous** (Ctrl+D) to make a linked copy of an earlier entry. |
 | Save | NoteBoc saves automatically. To save right away, press Ctrl+S. |
 | Comment | Open the **Comments** tab and choose **Post** (Ctrl+Enter). Locked entries accept comments. |
+| Record a reagent's source | Choose **Columns** and check **CAS number**, **Vendor**, **Catalog no.**, and **Batch (lot)**. To fill in a CAS number from PubChem, choose **Look up CAS**. To see a reagent's source, click its structure in the scheme. |
 | Work at the bench | Choose **Bench view** (Ctrl+Shift+B) for a larger table with masses and volumes in bold. |
 | Make an entry view-only | Choose **Lock entry** (Ctrl+Shift+L). |
 | Find an entry | Choose **Search** (Ctrl+K). |
